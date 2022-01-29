@@ -1,4 +1,4 @@
-## Windows 
+
 - download and install java [here](https://adoptopenjdk.net/) 
 
 **Note**: _Java v11 or newer is required to run the Lavalink.jar. Java v13 is recommended._ If you are using **sdkman** then _its a manager, not Java, you have to install sdkman and use sdkman to install Java_
