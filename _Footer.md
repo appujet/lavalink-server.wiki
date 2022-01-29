@@ -1,1 +1,1 @@
-Lavalink server can how multiple platform 
+Lavalink server can host in multiple platform 
