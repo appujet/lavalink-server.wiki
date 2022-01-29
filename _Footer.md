@@ -1,1 +1,1 @@
-Ygg
+Lavalink server can how multiple platform 
